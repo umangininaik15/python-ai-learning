@@ -37,3 +37,38 @@ company_website.display_details()
 print("-------------------")
 
 client_website.display_details()
+
+
+
+# Modifying object attributes
+
+class Developer:
+
+    def __init__(self, name, role, experience):
+        self.name = name
+        self.role = role
+        self.experience = experience
+
+    def display_details(self):
+        print(f"Name: {self.name}")
+        print(f"Role: {self.role}")
+        print(f"Experience: {self.experience} years")
+
+    def update_role(self, new_role):
+        self.role = new_role
+        print(f"Role updated to: {self.role}")
+
+
+developer = Developer("Umangini", "WordPress Developer", 10)
+
+developer.display_details()
+
+print("-------------------")
+
+# Update the role
+developer.update_role("Python Developer")
+
+print("-------------------")
+
+# Display updated details
+developer.display_details()
