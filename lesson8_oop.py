@@ -184,3 +184,36 @@ employee.display_details()
 employee.update_salary(60000)
 
 employee.display_details()
+
+
+
+# Lesson 8 - Polymorphism
+
+class WordPressDeveloper:
+
+    def develop(self):
+        print("Developing WordPress websites")
+
+
+class PythonDeveloper:
+
+    def develop(self):
+        print("Developing Python applications and APIs")
+
+
+class ReactDeveloper:
+
+    def develop(self):
+        print("Developing React user interfaces")
+
+
+# Create objects
+wordpress = WordPressDeveloper()
+python = PythonDeveloper()
+react = ReactDeveloper()
+
+
+# Call the same method on different objects
+wordpress.develop()
+python.develop()
+react.develop()
